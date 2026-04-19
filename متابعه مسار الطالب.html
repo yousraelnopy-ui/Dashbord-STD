@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<title>Dashboard</title>
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+<div class="flex min-h-screen">
+
+<!-- جزء السايد بار -->
+<aside class="w-64 bg-white shadow-lg p-6">
+
+<h2 class="text-2xl font-bold text-green-700 mb-8">مِشْكاة</h2> 
+<nav>
+  <ul class="space-y-4">
+
+    <li>
+      <a href="الملف الشخصي .html" class="flex items-center gap-3 text-gray-600 hover:text-green-900">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M5.121 17.804A9 9 0 1118.879 17.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+        </svg> <!--  كود ايقونه الملف الشخصي-->
+        الملف الشخصي
+      </a>
+    </li>
+
+    <li>
+      <a href="الاشتراك.html" class="flex items-center gap-3 text-gray-600 hover:text-green-900">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M12 6v12m-8-6h16"/>
+        </svg> <!-- كود ايقونه الاشتراك في المسار-->
+        الاشتراك في المسار
+      </a>
+    </li>
+
+    <li>
+      <a href="التقويم.html" class="flex items-center gap-3 text-gray-600 hover:text-green-900">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M8 7V3m8 4V3m-9 8h10m-12 9h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v11a2 2 0 002 2z"/>
+        </svg> <!-- كود ايقونه التقويم-->
+        التقويم
+      </a>
+    </li>
+
+    <li>
+      <a href="المكتبه القرآنيه.html" class="flex items-center gap-3 text-gray-600 hover:text-green-900">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 10h16M4 14h16M4 18h16"/>
+        </svg> <!-- كود ايقونه المكتببه القرآنيه-->
+        المكتبة القرآنية
+      </a>
+    </li>
+
+    <li>
+      <a href="المهام .html" class="flex items-center gap-3 text-gray-600 hover:text-green-900">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M5 13l4 4L19 7"/>
+        </svg> <!-- كود ايقونه المهام-->
+        المهام
+      </a>
+    </li>
+
+    <li>
+      <a href="متابعه مسار الطالب.html" class="flex items-center gap-3 text-gray-600 hover:text-green-900">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none"
+        viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M3 12h4l3 8 4-16 3 8h4"/>
+        </svg>  <!--كود ايقونه متابعه  المسار-->
+        متابعة مسار الطالب
+      </a>
+    </li>
+
+  </ul>
+</nav>
+
+</nav>
+
+<button class="mt-10 w-full bg-green-700 text-white py-2 rounded-lg">
+تسجيل خروج
+</button>
+
+</aside>
+<!--نهايه السايد بار-->
+<div class="flex-1 p-8">
+
+  <main class="flex-1 p-6">
+  <div class="flex justify-between items-center mb-6">
+    <input type="text" placeholder="ابحث في متابعه مسار الطالب..."
+      class="w-1/2 p-2 rounded-lg border focus:outline-none focus:ring-2 focus:ring-green-500">
+    </div>
+      <!-- العنوان -->
+   <main class="flex-1 bg-gray-100 min-h-screen p-6 space-y-6">
+
+  <!-- Welcome -->
+  <div>
+    <h2 class="text-2xl font-bold">مرحباً بك يا طالب العلم</h2>
+    <p class="text-gray-500">أنت الآن في المرحلة الثالثة من مسار الحفظ، استمر في التقدم!</p>
+  </div>
+
+  <!-- Top Section -->
+  <div class="grid lg:grid-cols-3 gap-4">
+
+    <!-- Progress Steps -->
+    <div class="bg-white p-5 rounded-xl shadow lg:col-span-2 space-y-4">
+      <div class="flex justify-between items-center">
+        <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm">
+          المستوى المتقدم
+        </span>
+        <p class="text-gray-500 text-sm">خريطة المسار التعليمي</p>
+      </div>
+
+      <div class="flex justify-between items-center text-center">
+
+        <!-- Step -->
+        <div class="space-y-2">
+          <div class="w-12 h-12 border-2 border-green-600 rounded-lg flex items-center justify-center">
+            <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" stroke-width="2"
+              viewBox="0 0 24 24">
+              <path d="M4 19.5A2.5 2.5 0 016.5 17H20"></path>
+              <path d="M20 22V6a2 2 0 00-2-2H6.5A2.5 2.5 0 004 6.5v13z"></path>
+            </svg>
+          </div>
+          <p class="text-sm">المرحلة 1</p>
+        </div>
+
+        <!-- Step -->
+        <div class="space-y-2">
+          <div class="w-12 h-12 bg-green-600 text-white rounded-lg flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"
+              viewBox="0 0 24 24">
+              <path d="M5 13l4 4L19 7"></path>
+            </svg>
+          </div>
+          <p class="text-sm">الجزء الأول</p>
+        </div>
+
+        <!-- Step -->
+        <div class="space-y-2">
+          <div class="w-12 h-12 bg-green-600 text-white rounded-lg flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"
+              viewBox="0 0 24 24">
+              <path d="M5 13l4 4L19 7"></path>
+            </svg>
+          </div>
+          <p class="text-sm">التأسيسي</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Progress % -->
+    <div class="bg-white p-5 rounded-xl shadow flex flex-col justify-between">
+      <div>
+        <p class="text-gray-500">الإنجاز العام</p>
+        <h2 class="text-3xl font-bold text-green-700">68%</h2>
+        <p class="text-sm text-gray-400 mt-1">
+          لقد أتممت 18 جزءًا من القرآن الكريم حتى الآن
+        </p>
+      </div>
+
+      <div class="w-full bg-gray-200 h-2 rounded-full mt-4">
+        <div class="bg-green-700 h-2 rounded-full w-[68%]"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Middle Section -->
+  <div class="grid lg:grid-cols-2 gap-4">
+
+    <!-- Next Task -->
+    <div class="bg-white p-5 rounded-xl shadow space-y-4">
+      <p class="text-gray-500">المحطة القادمة</p>
+      <h3 class="font-bold">اختبار الجزء الثالث</h3>
+      <p class="text-sm text-gray-500">
+        متبقي 4 صفحات فقط لتأهيلك للاختبار القادم
+      </p>
+
+      <div class="flex gap-1 mt-4">
+        <div class="w-6 h-3 bg-gray-300 rounded"></div>
+        <div class="w-6 h-3 bg-gray-300 rounded"></div>
+        <div class="w-6 h-3 bg-gray-500 rounded"></div>
+      </div>
+    </div>
+
+    <!-- Motivation -->
+    <div class="bg-white p-5 rounded-xl shadow flex gap-4 items-center">
+      <div class="space-y-2">
+        <p class="font-bold">"خيركم من تعلم القرآن وعلمه"</p>
+        <p class="text-sm text-gray-500">
+          لقد أظهرت التزامًا رائعًا هذا الأسبوع، استمر!
+        </p>
+
+        <button class="bg-green-700 text-white px-4 py-2 rounded-lg text-sm">
+          تابع ورد اليوم
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Weekly Activity -->
+  <div class="bg-white p-5 rounded-xl shadow">
+    <h3 class="font-bold mb-4">النشاط الأسبوعي</h3>
+
+    <div class="flex justify-between text-center">
+      <div><p>24</p><span class="text-xs text-gray-500">الأحد</span></div>
+      <div><p>25</p><span class="text-xs text-gray-500">الإثنين</span></div>
+      <div><p>26</p><span class="text-xs text-gray-500">الثلاثاء</span></div>
+      <div><p>27</p><span class="text-xs text-gray-500">الأربعاء</span></div>
+      <div class="border-b-2 border-green-600 pb-1">
+        <p>28</p><span class="text-xs">اليوم</span>
+      </div>
+      <div><p>29</p><span class="text-xs text-gray-500">الجمعة</span></div>
+      <div><p>30</p><span class="text-xs text-gray-500">السبت</span></div>
+    </div>
+  </div>
+
+</main>
+</div></div></body></html>
+   
